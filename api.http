@@ -1,0 +1,24 @@
+###
+POST http://localhost:3000/task
+Content-Type: application/json
+
+{
+  "app_name": "app1",
+  "task_name": "task1",
+  "cron": "30 * * * * *",
+  "url": "http://localhost:3000",
+  "status": 1
+}
+
+###
+GET http://localhost:3000/task?page=1&limit=10
+
+
+###
+DELETE http://localhost:3000/task
+Content-Type: application/json
+
+[1,2]
+
+###
+GET http://localhost:3000
